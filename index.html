@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rizkyridho90</title>
+  <meta name="description" content="rizkyridho90 — toko yang jujur, ramah, dan gampang dihubungi. Hubungi lewat WhatsApp atau dev@kydh.my.id.">
+  <meta name="author" content="rizkyridho90">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Favicon (foto si rambut oranye, bulat & transparan) -->
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Thumbnail saat link dibagikan -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="rizkyridho90">
+  <meta property="og:description" content="Toko yang jujur, ramah, dan gampang dihubungi. dev@kydh.my.id">
+  <meta property="og:image" content="assets/thumbnail.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="rizkyridho90">
+  <meta name="twitter:image" content="assets/thumbnail.png">
+
+  <!-- Font Dokdo: dipakai dari file lokal (fonts/Dokdo-Regular.ttf), cadangan dari Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dokdo&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Latar kotak-kotak putih yang bergerak -->
+  <div class="latar" aria-hidden="true"></div>
+
+  <header class="atas">
+    <a class="merek" href="#beranda" aria-label="rizkyridho90">
+      <img src="assets/profil.png" alt="" width="40" height="40">
+      <span>rizkyridho90</span>
+    </a>
+    <nav class="menu" aria-label="Menu utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#alasan">Kenapa Percaya</a>
+      <a href="#cara">Cara Pesan</a>
+      <a href="#kontak" class="tombol kecil">Hubungi</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BERANDA -->
+    <section class="beranda" id="beranda">
+      <div class="teks-beranda">
+        <p class="sapa">Halo, selamat datang!</p>
+        <h1>rizkyridho90</h1>
+        <p class="deskripsi">
+          Toko yang santai, jujur, dan gampang diajak ngobrol.
+          Ada pertanyaan? Tinggal chat aja, pasti dibalas dengan ramah.
+        </p>
+        <div class="aksi">
+          <a class="tombol wa" href="https://wa.me/6283150282642" target="_blank" rel="noopener">Chat WhatsApp</a>
+          <a class="tombol garis" href="mailto:dev@kydh.my.id">dev@kydh.my.id</a>
+        </div>
+      </div>
+
+      <div class="panggung">
+        <div class="cahaya"></div>
+        <div class="apung">
+          <img class="karakter" src="assets/karakter-buku.png" alt="Karakter berjaket hijau sedang membaca buku" width="783" height="1282">
+        </div>
+        <div class="bayangan"></div>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="bagian" id="tentang">
+      <div class="kartu profil reveal">
+        <video class="foto-profil" src="assets/profil.mp4" poster="assets/profil.png" autoplay loop muted playsinline></video>
+        <div>
+          <h2>Tentang Kami</h2>
+          <p>
+            Kami <strong>rizkyridho90</strong>. Kami ingin belanja jadi hal yang nyaman:
+            tanya dulu boleh, ngobrol dulu juga boleh. Nggak ada paksaan, nggak ada yang ditutup-tutupi.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- KENAPA PERCAYA -->
+    <section class="bagian" id="alasan">
+      <h2 class="judul reveal">Kenapa Boleh Percaya?</h2>
+      <div class="grid">
+        <article class="kartu reveal">
+          <span class="ikon">01</span>
+          <h3>Jujur apa adanya</h3>
+          <p>Yang kami sampaikan sesuai kenyataan. Kalau belum bisa, kami bilang belum bisa.</p>
+        </article>
+        <article class="kartu reveal">
+          <span class="ikon">02</span>
+          <h3>Gampang dihubungi</h3>
+          <p>Lewat WhatsApp atau email, pilih yang paling enak buat kamu.</p>
+        </article>
+        <article class="kartu reveal">
+          <span class="ikon">03</span>
+          <h3>Bahasanya santai</h3>
+          <p>Nggak pakai istilah ribet. Dijelaskan pelan-pelan sampai paham.</p>
+        </article>
+        <article class="kartu reveal">
+          <span class="ikon">04</span>
+          <h3>Tanya dulu, gratis</h3>
+          <p>Masih ragu? Tanya aja dulu. Mau lanjut atau nggak, itu keputusan kamu.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CARA PESAN -->
+    <section class="bagian" id="cara">
+      <h2 class="judul reveal">Cara Pesan, Gampang Kok</h2>
+      <ol class="langkah">
+        <li class="reveal"><b>Chat kami</b><span>Klik tombol WhatsApp atau kirim email.</span></li>
+        <li class="reveal"><b>Ceritakan kebutuhanmu</b><span>Tulis singkat aja, nanti kami bantu.</span></li>
+        <li class="reveal"><b>Sepakat, lalu lanjut</b><span>Semua dijelaskan jelas sebelum kamu memutuskan.</span></li>
+      </ol>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="bagian" id="kontak">
+      <h2 class="judul reveal">Hubungi Kami</h2>
+      <div class="kontak reveal">
+        <a class="tombol wa besar" href="https://wa.me/6283150282642" target="_blank" rel="noopener">WhatsApp Business</a>
+        <a class="tombol garis besar" href="mailto:dev@kydh.my.id">dev@kydh.my.id</a>
+      </div>
+
+      <!-- Thumbnail dev@kydh.my.id -->
+      <div class="spanduk reveal">
+        <video src="assets/thumbnail.mp4" poster="assets/thumbnail.png" autoplay loop muted playsinline aria-label="dev@kydh.my.id"></video>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kaki">
+    <p>&copy; <span id="tahun">2026</span> rizkyridho90</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
