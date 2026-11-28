@@ -1,0 +1,7 @@
+Taruh file font Anda di folder ini dengan nama persis:
+
+    Dokdo-Regular.ttf
+
+File itu akan otomatis dipakai oleh css/style.css.
+Selama file belum ada, website memakai Dokdo dari Google Fonts (butuh internet),
+jadi tampilannya tetap sama.
